@@ -1,0 +1,64 @@
+.header {
+    background: linear-gradient(rgba(0, 0, 0, 0.9) 10%, rgba(0, 0, 0, 0.6) 20%),
+    url("../images/background.JPG");
+    height: 100vh;
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+    background-attachment: scroll, fixed;
+}
+
+.header__content {
+    padding-top: 200px;
+    padding-left: 250px;
+    color: rgb(241, 219, 218);
+}
+
+.header__title {
+    font-size: var(--larger-text);
+}
+
+.header__text {
+    font-family: 'story script';
+    font-size: var(--medium-text);
+    padding-left: 10px;
+}
+
+@media screen and (max-width: 1025px) {
+    .header__content {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding-left: 0;
+    }
+}
+
+@media screen and (max-width: 640px) {
+    .header__title {
+        font-size: var(--large-text);
+    }
+
+    .header__text {
+        font-size: var(--medium-text);
+    }
+}
+
+@media screen and (max-width: 540px) {
+    .header__title {
+        font-size: var(--medium-large-text);
+    }
+
+    .header__text {
+        font-size: var(--small-text);
+    }
+}
+
+@media screen and (max-width: 450px) {
+    .header__title {
+        font-size: var(--medium-text);
+    }
+    
+    .header__text {
+        font-size: var(--smaller-text);
+    }
+}

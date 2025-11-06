@@ -1,0 +1,162 @@
+.about {
+    background: linear-gradient(black 5%, rgb(2, 44, 122)50%);
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 20px;
+    padding: 100px 90px 50px 30px;
+    align-items: center;
+    margin: 0;
+}
+
+
+.about__heading {
+    margin: 0 auto 20px;
+}
+
+.about__text {
+    box-shadow: var(--white-boxshadow);
+    padding: 20px;
+    background-color: rgba(0, 140, 255, 0.74);
+    margin-top: 20px;
+    margin-left: 30px;
+    max-width: 800px;
+    border-radius: var(--radius);
+}
+
+.about__paragraph {
+    margin-top: 30px;
+}
+
+.about__media_player {
+    display: flex;
+    margin-left: 30px;
+    margin-top: 30px;
+    aspect-ratio: 16/9;
+    max-width: 840px;
+    box-shadow: var(--white-boxshadow);
+}
+
+.about__video {
+    border: none;
+    border-radius: var(--radius);
+    width: 100%;
+    height: 100%;
+}
+
+.about__demos {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.about__image {
+    max-width: 400px;
+    max-height: 360px;
+    border-radius: var(--radius);
+    display: block;
+    position: relative;
+    box-shadow: var(--black-boxshadow);
+    transition: transform 0.3s ease;
+}
+
+.about__image:not(:first-child) {
+    margin-bottom: -40px;
+}
+
+.about__image:nth-child(odd) {
+    transform: rotate(4deg);
+}
+
+.about__image:nth-child(even) {
+    transform: rotate(-4deg);
+}
+
+.about__image:hover {
+    transform: scale(1.03) rotate(0deg);
+    z-index: 2;
+}
+
+@media screen and (max-width: 1550px) {
+    .about {
+        padding: 100px 30px 50px;
+    }
+}
+
+@media screen and (max-width: 1100px) {
+    .about {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .about__demos {
+        flex-direction: row;
+        margin-top: 30px;
+    }
+
+    .about__image {
+        max-width: 300px;
+    }
+
+    .about__image:not(:first-child) {
+    margin-bottom: 0;
+}
+}
+
+@media screen and (max-width: 950px) {
+
+    .about__text {
+        margin-left: 0;
+    }
+
+    .about__media_player {
+        margin-left: 0;
+    }
+
+    .about__image {
+        max-width: 280px;
+    }
+}
+
+@media screen and (max-width: 870px) {
+    .about {
+        padding: 80px 30px 50px;
+    }
+
+    .about__image {
+        max-width: 250px;
+    }
+}
+
+@media screen and (max-width: 770px) {
+    .about__image {
+        max-width: 220px;
+    }
+}
+
+@media screen and (max-width: 690px) {
+    .about__image {
+        max-width: 190px;
+    }
+}
+
+@media screen and (max-width: 590px) {
+    .about {
+        padding: 50px 30px 50px;
+    }
+
+    .about__image {
+        max-width: 150px;
+    }
+}
+
+@media screen and (max-width: 460px) {
+    .about__image {
+        max-width: 120px;
+    }
+}
+
+@media screen and (max-width: 385px) {
+    .about__image {
+        max-width: 100px;
+    }
+}

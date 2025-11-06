@@ -1,0 +1,30 @@
+:root {
+    --radius: 10px;
+    --radius-small: 3px;
+
+    --white-boxshadow: 5px 5px 10px rgb(233, 233, 233);
+    --black-boxshadow: 5px 5px 15px 0 rgba(0,0,0,0.9);
+
+    --larger-text: 7rem;
+    --large-text: 6rem;
+    --medium-large-text: 5rem;
+    --medium-text: 3rem;
+    --small-text: 2rem;
+    --smaller-text: 1.5rem;
+    --smallest-text: 1rem;
+    --miniature-text: 0.9rem;
+}
+
+.html {
+    font-size: 62.5%;
+    scroll-behavior: smooth;
+    box-sizing: border-box;
+}
+
+.page {
+    background-color: rgb(2, 44, 122);
+    font-family: 'Inter', 'Story script', sans-serif;
+    line-height: 20px;
+    color:rgb(241, 219, 218);
+    
+}

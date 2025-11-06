@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Gian Trujillo Portfolio">
+    <meta name="author" content="Gian Trujillo">
+    <meta name="keywords" content="Gian Trujillo">
+    <title>Gian Trujillo Portfolio</title>
+    <link rel="stylesheet" href="./styles/index.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Story+Script&display=swap" rel="stylesheet">
+    <link rel="icon" href="">
+</head>
+<body>
+    <div class="page">
+        
+        <header class="header">
+            <div class="nav__container">
+                <nav class="nav">
+                    <ul class="nav__list">
+                        <li class="nav__link-holder"><a class="nav__link" href="#about">About me</a></li>
+                        <li class="nav__link-holder"><a class="nav__link" href="#project">Projects</a></li>
+                        <li class="nav__link-holder"><a class="nav__link" href="#techs">Technologies</a></li>
+                        <li class="nav__link-holder"><a class="nav__link" href="#contact">Contact</a></li>
+                    </ul>
+                </nav>
+            </div>
+            <div class="header__content">
+                <h1 class="header__title">Gian Trujillo</h1>
+                <p class="header__text">Front-End Web Developer</p>
+            </div>
+        </header>
+        <main class="content">
+            <section class="about" id="about">
+                <div class="about__info">
+                    <div class="about__text">
+                        <h2 class="about__heading">About me</h2>
+                        <p class="about__paragraph">When creating art, whether it's designing websites or creating video/photo content, I have always focused on perfecting it down to the smallest detail. I quite enjoy creating things and that passion has taken me to the world of website development, where I hope to one day leave an enormous footprint.</p>
+                        <p class="about__paragraph">My journey as a web developer begun with TripleTen, where I have built expertise in HTML, CSS, JavaScript, REST API, Git and GitHub. As the next step, I will be learning React.js, Node.js and MongoDB, and thus complete my full stack web developer program.</p>
+                        <p class="about__paragraph">Outside of the web development realm, I enjoy creating video and photography content where I too try my best to focus on every single detail. I am certified in Adobe After Effects, though for my videos I use Davinci Resolve and I enjoy editing my photos in Adobe Lightroom</p>
+                    </div>
+                    <div class="about__media_player">
+                        <iframe class="about__video"
+                        loading="lazy" title="Gumlet video player"
+                        src="https://play.gumlet.io/embed/6902877a566e79be7b68ebef?background=false&autoplay=false&loop=true&disableControls=true"
+                        allow="accelerometer; gyroscope; autoplay; encrypted-media; picture-in-picture; fullscreen;">
+                        </iframe>
+                    </div>    
+                </div>
+                <div class="about__demos">
+                    <img class="about__image" src="./images/astrophoto.jpg" alt="An astrophoto">
+                    <img class="about__image" src="./images/mountain.jpg" alt="A mountain">
+                    <img class="about__image" src="./images/DSC_6018.jpg" alt="Cenote la Poza">
+                </div>
+            </section>
+            <section class="project" id="project">
+                <div class="project__section">
+                    <div class="project__description">
+                        <div class="project__text">
+                            <h2 class="project__title">Project</h2>
+                            <h3>Around The U.S</h3>
+                            <p>A page that simulates a social media account, where users can post pictures along with the name by pasting the URL to their picture and they can also edit their information such as name and career.</p>
+                        </div>
+                        <div class="project__text">
+                            <p>The website shows the use of:</p>
+                            <ul>
+                                <li>HTML - used to design the markup of the page</li>
+                                <li>CSS - styles were applied and ordered in different files to save space</li>
+                                <li>JavaScript - using object oriented programming (OOP), modules were loosely coupled and organized</li>
+                                <li>REST API - the page was connected to the TripleTen API to update information in the server as well</li>
+                            </ul>
+                            
+                            <a href="https://gian-trujillo.github.io/web_project_around/" target="_blank" class="project__link"><button class="project__button">Visit Website</button></a>
+                        </div>
+                    </div>
+                    <div class="video__media_player">
+                        <iframe 
+                            loading="lazy" title="Gumlet video player" class="project__video video"
+                            src="https://play.gumlet.io/embed/6903af78a5b40b283e082f07?background=false&autoplay=true&loop=true&disableControls=true"
+                            allow="gyroscope; autoplay; encrypted-media; picture-in-picture; fullscreen;">
+                        </iframe>
+                    </div>               
+                </div>
+                <div class="project__section">
+                    <div class="video__media_player">
+                        <iframe 
+                        loading="lazy" title="Gumlet video player"
+                        class="project__video video"
+                        src="https://play.gumlet.io/embed/6904e16ca73e176902790195?background=false&autoplay=true&loop=true&disableControls=true"
+                        allow="accelerometer; gyroscope; autoplay; encrypted-media; picture-in-picture; fullscreen;">
+                    </iframe>
+                </div>
+                <div class="project__description">
+                    <div class="project__text">
+                        <h2 class="project__title">Project</h2>
+                        <h3>Coffee Shop Triple Peaks</h3>
+                        <p>A website created using front-end technology, it shows a standard reservation page for a coffee shop where users can reserve a table, view recipes to make their own coffee thanks to the integrated multimedia elements or visit the coffee shop's social media accounts.</p>
+                    </div>
+                    <div class="project__text">
+                        <p>Using HTML and CSS (flexbox) only, this website shows proper organization and styling of elements using the BEM methodology ensuring that both the code and the website are visually appealing and understandable.</p>
+                        <a href="https://gian-trujillo.github.io/web_project_coffeeshop/" target="_blank" class="project__link"><button class="project__button">Visit Website</button></a>
+                    </div>
+                </div>
+                </div>
+                <div class="project__section">
+                    <div class="project__images">
+                        <img class="project__image" src="./images/Patria_snap_1.png" alt="screenshot of project">
+                        <img class="project__image" src="./images/Patria_snap_2.png" alt="screenshot of project">
+                    </div>
+                    <div class="project__description">
+                        <div class="project__text">
+                            <h2 class="project__title">Project</h2>
+                            <h3>De Patria a Patria</h3>
+                            <p>Using front end technology, this websites shows potential for a portfolio type showcase of a traveler's experience visiting Kentucky and travelling to Burundi, it can also be adapted to any travellers profile, packed with a description, a grid of pictures and a few purchasable NFTs from the person's travels.</p>
+                        </div>
+                        <div class="project__text">
+                            <p>This website shows proper HTML and CSS organization using flexbox and BEM methodology and it implements a grid display for several pictures added to the HTML document.</p>
+                            <p>It has great potential to be used as a NFT store for anyone looking to sell pictures they took from around the world.</p>
+                            <a href="https://gian-trujillo.github.io/web_project_homeland/" target="_blank" class="project__link"><button class="project__button">Visit Website</button></a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="techs" id="techs">
+                <div class="techs__title-holder">
+                    <h2 class="techs__title">Technologies:</h2>
+                </div>
+                <div class="techs__display">
+                    <div class="techs__holder">
+                        <p class="techs__label">HTML</p>
+                        <img class="techs__logo" src="./images/HTML_logo.png" alt="">
+                    </div>
+                    <div class="techs__holder">
+                        <p class="techs__label">CSS</p>
+                        <img class="techs__logo" src="./images/CSS_logo.png" alt="">
+                    </div>
+                    <div class="techs__holder">
+                        <p class="techs__label">JavaScript</p>
+                        <img class="techs__logo" src="./images/JS_logo.png" alt="">
+                    </div>
+                    <div class="techs__holder">
+                        <p class="techs__label">Git</p>
+                        <img class="techs__logo" src="./images/git_logo.png" alt="">
+                    </div>
+                    <div class="techs__holder">
+                        <p class="techs__label">GitHub</p>
+                        <img class="techs__logo" src="./images/github_logo.png" alt="">
+                    </div>
+                    <div class="techs__holder">
+                        <p class="techs__label">Figma</p>
+                        <img class="techs__logo" src="./images/Figma_logo.png" alt="">
+                    </div>
+                    <div class="techs__holder">
+                        <p class="techs__label">After Effects</p>
+                        <img class="techs__logo" src="./images/aftereffects_logo.png" alt="">
+                    </div>
+                </div>
+                <div class="techs__resume">
+                    <a href="./assets/documents/Gian_Trujillo_CV.pdf" target="_blank">
+                        <button class="techs__button">Download CV (Spanish)</button>
+                    </a>
+                    <a href="./assets/documents/Gian_Trujillo_CV_English.pdf" target="_blank">
+                        <button class="techs__button">Dowload CV (English)</button>
+                    </a>
+                </div>
+            </section>
+            <section class="contact" id="contact">
+                <div class="contact__info">
+                    <div class="contact__title-container">
+                        <h2 class="contact__title">Let's have</h2>
+                        <h2 class="contact__title">a chat!</h2>
+                    </div>
+                    <div class="contact__line"></div>
+                    <div class="contact__links">
+                        <a class="contact__link" href="mailto:giantrujillo98@gmail.com" target="_blank"><img class="contact__icon" src="./images/gmail_logo.png" alt=""> giantrujillo98@gmail.com</a>
+                        <a class="contact__link" href="https://www.linkedin.com/in/gian-trujillo/" target="_blank"><img class="contact__icon" src="./images/linkedin_logo.png" alt="">linkedin.com/in/gian-trujillo/</a>
+                        <a class="contact__link" href="https://github.com/gian-trujillo" target="_blank"><img class="contact__icon" src="./images/github_logo.png" alt="">github.com/gian-trujillo</a>
+                        <a class="contact__link" href="https://www.instagram.com/skylens_adventures/" target="_blank"><img class="contact__icon" src="./images/insta_logo.png" alt="">Skylens_adventures</a>
+                    </div>
+                </div>
+            </section>
+        </main>
+        <footer class="footer">
+            <div class="footer__line"></div>
+            <div>
+                <p class="footer__text">© 2025 Gian Trujillo</p>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>
